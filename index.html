@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Um Convite Especial ✨</title>
+    <!-- Google Fonts: Pacifico (romantic) and Quicksand (rounded & friendly) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Quicksand:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Background Sparkles and Hearts -->
+    <div class="background-decorations" id="decorations"></div>
+
+    <div class="container">
+        <!-- Card Phase 1: The Question -->
+        <div class="card" id="question-card">
+            <div class="fairy-container">
+                <!-- Cute SVG Heart with wings / fairy sparkles -->
+                <svg class="sparkle-heart" viewBox="0 0 100 100" width="100" height="100">
+                    <defs>
+                        <linearGradient id="heartGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" stop-color="#ff758c" />
+                            <stop offset="100%" stop-color="#ff7eb3" />
+                        </linearGradient>
+                    </defs>
+                    <path class="heart-path" d="M 50,30 C 50,30 43,17 30,17 C 18,17 10,27 10,38 C 10,57 33,75 50,85 C 67,75 90,57 90,38 C 90,27 82,17 70,17 C 57,17 50,30 50,30 Z" fill="url(#heartGrad)" />
+                    <!-- Sparkle dots -->
+                    <circle cx="20" cy="20" r="2" fill="#fff" class="sparkle s1" />
+                    <circle cx="80" cy="25" r="3" fill="#fff" class="sparkle s2" />
+                    <circle cx="50" cy="10" r="1.5" fill="#fff" class="sparkle s3" />
+                    <circle cx="15" cy="65" r="2.5" fill="#fff" class="sparkle s4" />
+                    <circle cx="85" cy="70" r="2" fill="#fff" class="sparkle s5" />
+                </svg>
+            </div>
+            
+            <h1 class="main-title">Quer sair comigo? 🥺</h1>
+            <p class="subtitle">Escolha com o coração, Duda! ✨</p>
+            
+            <div class="btn-group">
+                <button class="btn btn-yes" id="yes-btn">Sim! 💖</button>
+                <button class="btn btn-no" id="no-btn">Não 💔</button>
+            </div>
+        </div>
+
+        <!-- Card Phase 2: The Acceptance (Success Screen) -->
+        <div class="card hidden" id="success-card">
+            <div class="fairy-wings-container">
+                <!-- Fairy / Tinker Bell magic wand SVG -->
+                <svg viewBox="0 0 100 100" width="120" height="120" class="magic-wand-svg">
+                    <path d="M 30,85 L 70,35" stroke="#fff" stroke-width="4" stroke-linecap="round" filter="drop-shadow(0 0 8px rgba(255, 255, 255, 0.8))" />
+                    <path d="M 70,35 L 73,30 L 76,35 L 81,36 L 77,40 L 78,45 L 73,42 L 68,45 L 69,40 L 65,36 Z" fill="#ffd700" filter="drop-shadow(0 0 10px #ffeb3b)" class="wand-star" />
+                    <circle cx="73" cy="35" r="15" fill="none" stroke="rgba(255, 255, 255, 0.4)" stroke-dasharray="4,4" class="magic-ring" />
+                </svg>
+            </div>
+            
+            <h1 class="success-title">Chama! 🔥🌹</h1>
+            <div class="neymar-container">
+                <img src="neymar_rose.png" alt="Neymar segurando flor" class="neymar-img">
+            </div>
+            <div class="success-message">
+                <p class="highlight-text">Data marcada para hoje, Tinker Bell! 📅🧚‍♀️</p>
+                <div class="quote-container">
+                    <p class="quote-text">"nada ganha de um homem insistente"</p>
+                    <p class="quote-author">por Ceará. conhecido como C</p>
+                </div>
+            </div>
+            
+            <div class="floating-hearts-success" id="success-hearts"></div>
+        </div>
+    </div>
+
+    <!-- Custom Modal for Infinite Recusal Confirmation -->
+    <div class="modal-overlay hidden" id="confirm-modal">
+        <div class="modal-card">
+            <div class="modal-image-container">
+                <img src="neymar_sad.png" alt="Neymar Reação" class="modal-neymar-img" id="modal-neymar-img">
+            </div>
+            <h2 class="modal-title" id="modal-question">Tem certeza disso? 🥺</h2>
+            <div class="modal-btn-group">
+                <button class="modal-btn modal-btn-continue" id="modal-no-btn">Sim, tenho certeza 💔</button>
+                <button class="modal-btn modal-btn-cancel" id="modal-yes-btn">Cancelar (Aceitar ❤️)</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
